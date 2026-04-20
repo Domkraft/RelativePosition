@@ -1,0 +1,6 @@
+{
+  "name": "Allsvenskan PPM Visualizer",
+  "description": "Visualiserar poäng per match för Allsvenskan baserat på SVT Text TV sid 343.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
